@@ -1,0 +1,32 @@
+// Matheus Lima de Santana - RA: 00357187
+
+
+import java.util.Scanner;
+
+public class CalculoNotas {
+    public static void main(String[] args) {
+        // Criacao do objeto Scanner para entrada de dados do usuario
+        Scanner ler = new Scanner(System.in);
+
+        System.out.println("Avaliador de Criterio");
+
+        // Solicita e le as notas digitadas pelo usuÃ¡rio
+        System.out.print("Digite a nota A1: ");
+        float nota1 = ler.nextFloat();
+
+        System.out.print("Digite a nota A2: ");
+        float nota2 = ler.nextFloat();
+
+        System.out.print("Digite a nota A3: ");
+        float nota3 = ler.nextFloat();
+
+        System.out.print("Digite a nota A4: ");
+        float nota4 = ler.nextFloat();
+
+        CriterioAvaliacao avaliacao = new CriterioAvaliacao(nota1, nota2, nota3, nota4);
+        avaliacao.exibirResultado();
+
+        // Fecha o Scanner para evitar vazamento de recursos
+        ler.close();
+    }
+}
